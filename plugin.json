@@ -1,0 +1,15 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "ollama-desktop-bridge",
+  "version": "0.1.0",
+  "description": "Delegate suitable drafting, summarizing, and extraction tasks to a local Ollama model.",
+  "extensions": {
+    "com.openai": {
+      "requires_local_executor": true,
+      "interface": {
+        "displayName": "Ollama Desktop Bridge",
+        "shortDescription": "Ask a local Ollama model."
+      }
+    }
+  }
+}
